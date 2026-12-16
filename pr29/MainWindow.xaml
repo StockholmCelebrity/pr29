@@ -1,0 +1,44 @@
+﻿<Window x:Class="pr29.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:pr29"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="480" Width="800"
+        WindowStartupLocation="CenterScreen">
+    
+
+    <Grid Background="White">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="75"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="0" Background="#FAE5D3">
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="5,0">
+                <Image x:Name="LogoImage" Source="/pr29;component/logo.jpg" Width="95" Height="65" Stretch="UniformToFill" Margin="0,0,15,0"/>
+                <TextBlock Text="Картинки" FontSize="38" VerticalAlignment="Center" Foreground="Black"/>
+            </StackPanel>
+        </Grid>
+
+        <Grid Grid.Row="1" Margin="10">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="165"/>
+            </Grid.ColumnDefinitions>
+
+            <Image x:Name="MainImage" Grid.Column="0" Stretch="Uniform" Margin="0,0,10,0"/>
+
+            <StackPanel Grid.Column="1" VerticalAlignment="Top">
+                <Button Content="Открыть" Height="26" Margin="0,0,0,10" Click="OpenImage_Click"/>
+                <Button Content="Сохранить" Height="26" Margin="0,0,0,10" Click="SaveImage_Click"/>
+                <Button Content="Красный" Height="26" Margin="0,0,0,10" Click="RedChannel_Click"/>
+                <Button Content="Зеленый" Height="26" Margin="0,0,0,10" Click="GreenChannel_Click"/>
+                <Button Content="Синий" Height="26" Margin="0,0,0,10" Click="BlueChannel_Click"/>
+                <Button Content="Негатив" Height="26" Margin="0,0,0,10" Click="Negative_Click"/>
+                <Button Content="Скрытое изображение" Height="26" Margin="0,0,0,10" Click="DecodeClue_Click"/>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Window>
